@@ -1,0 +1,105 @@
+:root {
+  --color-dark: #361999;
+  --color-light: #78fff1;
+}
+body {
+  font-family: Arial;
+  background: linear-gradient(
+    to top right,
+    var(--color-dark),
+    var(--color-light)
+  );
+}
+h2 {
+  display: flex;
+  font-size: 28px;
+}
+h1 {
+  font-size: 36px;
+}
+
+section,
+header {
+  padding: 10px 60px 20px 60px;
+  background-color: white;
+  width: 960px;
+  margin: 0 auto;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-list {
+  
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+}
+
+.nav-list li {
+  text-align: center;
+  flex: 1;
+}
+
+.nav-list li:first-child {
+  margin-left: 20px;
+}
+
+.nav-list li:last-child {
+  margin-right: 20px;
+}
+
+.nav-list a {
+  
+  display: block;
+  padding: 15px 0;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.nav-list a:hover {
+  background-color: rgb(111, 111, 220);
+}
+
+.kontakt{
+  font-size: 30px;
+}
+.book-container {
+  position: relative;
+  display: flex;
+  align-items:  flex-start; /* wyrównuje elementy w pionie */
+  margin-bottom: 30px; /* odstęp między książkami */
+  
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+.book{
+  border: 10px;
+  width: 355px;
+  height: 500px;
+  margin-right: 20px;
+}
+.borrow-btn {
+  position: absolute; /* Ustawienie pozycji absolutnej */
+  bottom: 10px; /* Odstęp od dołu kontenera */
+  right: 10px; /* Odstęp od prawej strony kontenera */
+  background-color: #361999;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+.borrow-btn:hover {
+  background-color: #5641b4; /* zmianan koloru przyciusku po najechaniu */
+}

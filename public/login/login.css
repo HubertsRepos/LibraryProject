@@ -1,0 +1,87 @@
+:root {
+  --color-dark: #361999;
+  --color-light: #78fff1;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Helvetica, sans-serif;
+  height: 100vh;
+  background: linear-gradient(
+    to top right,
+    var(--color-dark),
+    var(--color-light)
+  ); 
+}
+form {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0px 8px 24px 0 rgba(0, 0, 0, 0.3);
+  max-width: 300px;
+  padding: 36px 24px;
+  text-align: center;
+  width: 100%; /* Zapewnia responsywność */
+}
+.form__input-container {
+  margin-bottom: 24px;
+  position: relative;
+}
+input {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px 0 rgba(0, 0, 0, 0.2);
+  color: white;
+  font-size: 16px;
+  padding: 12px;
+  width: 100%;
+}
+input:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+}
+label {
+  color: white;
+  font-size: 16px; 
+  position: absolute;
+  left: 50%; /* Wyśrodkowanie poziome */
+  top: 50%; /* Wyśrodkowanie pionowe */
+  transform: translate(-50%, -50%); /* Zapewnia idealne wyśrodkowanie */
+  transition: all 0.3s ease;
+  opacity: 0.6;
+  pointer-events: none; /* Uniemożliwia kliknięcie w etykietę */
+}
+input:focus + label,
+input:not(:placeholder-shown) + label {
+  top: -20px; /* Przesuwa etykietę wyżej */
+  left: 10%; /* Dopasowuje pozycję po przesunięciu */
+  font-size: 12px; /* Zmniejsza czcionkę po animacji */
+  opacity: 1;
+}
+input:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+}
+button {
+  background: linear-gradient(to left, var(--color-dark), var(--color-light));
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 12px;
+  width: 100%;
+  transition: background 0.3s ease;
+  margin: 8px 0;
+}
+button:hover {
+  background: linear-gradient(to right, var(--color-light), var(--color-dark));
+}
+button:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+}

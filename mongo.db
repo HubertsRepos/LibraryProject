@@ -1,0 +1,36 @@
+const mongoose = require('mongoose');
+
+// Połączenie z bazą danych MongoDB
+mongoose.connect('mongodb://localhost:27017/biblioteka', { useNewUrlParser: true, useUnifiedTopology: true });
+
+// Definicja schematu dla książek
+const bookSchema = new mongoose.Schema({
+  bookId: String,
+  title: String,
+  available: Boolean
+});
+
+// Tworzenie modelu dla kolekcji books
+const Book = mongoose.model('Book', bookSchema);
+
+// Schemat dla użytkowników 
+const userSchema = new mongoose.Schema({
+  username: String,
+  email: String
+});
+
+// Tworzenie modelu dla kolekcji users
+const User = mongoose.model('User', userSchema);
+
+// Dodanie przykładowych książek
+const books = [
+  { bookId: '1', title: 'Władca pierścieni: Drużyna pierścienia', available: true },
+  { bookId: '2', title: 'Władca pierścieni: Dwie wieże', available: true },
+  { bookId: '3', title: 'Władca pierścieni: Powrót króla', available: true }
+];
+
+// Dodanie książek do bazy danych
+books.forEach(book => Book.create(book));
+
+// Zamknięcie połączenia z bazą danych
+mongoose.connection.close();

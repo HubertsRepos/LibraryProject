@@ -1,0 +1,94 @@
+:root {
+  --color-dark: #361999;
+  --color-light: #78fff1;
+}
+body {
+  font-family: Arial;
+  background: linear-gradient(
+    to top right,
+    var(--color-dark),
+    var(--color-light)
+  );
+}
+h2 {
+  font-size: 28px;
+}
+h1 {
+  font-size: 36px;
+}
+span {
+  color: grey;
+}
+img {
+  width: 300px;
+  height: 100px;
+}
+section,
+header {
+  padding: 10px 60px 20px 60px;
+  background-color: white;
+  width: 960px;
+  margin: 0 auto;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+}
+
+.nav-list li {
+  text-align: center;
+  flex: 1;
+}
+
+.nav-list li:first-child {
+  margin-left: 20px;
+}
+
+.nav-list li:last-child {
+  margin-right: 20px;
+}
+
+.nav-list a {
+  display: block;
+  padding: 15px 0;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.nav-list a:hover {
+  background-color: rgb(111, 111, 220);
+}
+address{
+  display: grid;
+  place-items: center;
+}
+address img {
+  width: 15px;
+  height: 15px;
+background-color: cornflowerblue;
+margin-right: 10px;
+padding: 8px;
+vertical-align: middle;
+border-radius: 50%;
+line-height: 20px;
+}
+.map{
+  width: 947px;
+  height: 692px;
+  grid: center;
+}
+.kontakt{
+  font-size: 30px;
+}
+

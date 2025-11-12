@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logowanie</title>
+    <link rel="stylesheet" href="login.css" />
+    <script src="login.js"></script> 
+  </head>
+  <body>
+    <form autocomplete="off" onsubmit="return false;"> <!-- zapobiega przeładowaniu -->
+      <div class="form__input-container">
+        <input id="user" type="text" placeholder="" />
+        <label for="user">User</label>
+      </div>
+      <div class="form__input-container"> 
+        <input id="password" type="password" placeholder="" />
+        <label for="password">Password</label>
+      </div class="form-buttons">
+      <button type="button" onclick="login()">Zaloguj</button> 
+      <button type="button" onclick="register()">Rejestracja</button>
+    </form>
+  </body>
+</html>
